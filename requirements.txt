@@ -1,0 +1,18 @@
+ Pillow>=10.4.0
+PyJWT
+SQLAlchemy
+bcrypt
+fastapi
+keras
+matplotlib
+numpy
+opencv-python
+pandas
+passlib
+pydantic
+python-dotenv
+python-jose[cryptography]
+python-multipart
+scikit-learn
+tensorflow
+uvicorn

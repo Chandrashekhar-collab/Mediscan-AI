@@ -1,0 +1,56 @@
+# Environment variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+*_backup.db
+sql_app_backup.db
+
+# ML specific / Large Artifacts
+models/
+weights/
+datasets/
+dataset/
+*.keras
+*.h5
+*.pb
+
+# Private Data / Patient Images
+uploads/
+private/
+patient_data/
+
+# Kaggle Credentials
+kaggle.json
+.kaggle/
+
+# Frontend build artifacts
+build/
+dist/
+node_modules/
+
+# Docker
+.dockerignore
